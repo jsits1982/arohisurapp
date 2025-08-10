@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://cggmpv2y10s2v"]
+
+[ext_resource type="Script" uid="uid://bd8eqa7831e02" path="res://MainMenu/PitchDetector.gd" id="1_db0d8"]
+
+[sub_resource type="AudioStreamMicrophone" id="AudioStreamMicrophone_td4n3"]
+
+[node name="PitchDetector" type="Node"]
+script = ExtResource("1_db0d8")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = SubResource("AudioStreamMicrophone_td4n3")
+autoplay = true
+bus = &"MicInput"

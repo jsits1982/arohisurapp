@@ -1,0 +1,43 @@
+{
+    "semitones": {
+        "S": 0, "r": 1, "R": 2, "g": 3, "G": 4, "M": 5, "M⁺": 6, "P": 7, "d": 8, "D": 9, "n": 10, "N": 11
+    },
+    "raags": [
+        {
+            "id": "yaman", 
+            "name": "Raag Yaman", 
+            "description": "First-step evening raag. Known for its tranquility and beauty, it's often the first raag taught to students.", 
+            "is_premium": false,
+            "modules": {
+                "arohi": [
+                    {"note": "S", "octave": 1}, {"note": "R", "octave": 1}, {"note": "G", "octave": 1}, 
+                    {"note": "M⁺", "octave": 1}, {"note": "P", "octave": 1}, {"note": "D", "octave": 1}, 
+                    {"note": "N", "octave": 1}, {"note": "S", "octave": 2}
+                ],
+                "avrohi": [
+                    {"note": "S", "octave": 2}, {"note": "N", "octave": 1}, {"note": "D", "octave": 1}, 
+                    {"note": "P", "octave": 1}, {"note": "M⁺", "octave": 1}, {"note": "G", "octave": 1}, 
+                    {"note": "R", "octave": 1}, {"note": "S", "octave": 1}
+                ]
+            }
+        },
+        {
+            "id": "bhairav", 
+            "name": "Raag Bhairav", 
+            "description": "A serene morning melody, evoking a devotional and meditative mood.", 
+            "is_premium": false,
+            "modules": {
+                "arohi": [
+                    {"note": "S", "octave": 1}, {"note": "r", "octave": 1}, {"note": "G", "octave": 1},
+                    {"note": "M", "octave": 1}, {"note": "P", "octave": 1}, {"note": "d", "octave": 1},
+                    {"note": "N", "octave": 1}, {"note": "S", "octave": 2}
+                ],
+                "avrohi": [
+                    {"note": "S", "octave": 2}, {"note": "N", "octave": 1}, {"note": "d", "octave": 1},
+                    {"note": "P", "octave": 1}, {"note": "M", "octave": 1}, {"note": "G", "octave": 1},
+                    {"note": "r", "octave": 1}, {"note": "S", "octave": 1}
+                ]
+            }
+        }
+    ]
+}

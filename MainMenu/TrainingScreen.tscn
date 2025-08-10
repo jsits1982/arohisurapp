@@ -1,0 +1,92 @@
+[gd_scene load_steps=3 format=3 uid="uid://cwx7p4xgyqj7c"]
+
+[ext_resource type="Script" uid="uid://csts4skkvr2rp" path="res://MainMenu/TrainingScreen.gd" id="1_abcde"]
+[ext_resource type="PackedScene" uid="uid://dflojkevvt17d" path="res://MainMenu/Bird.tscn" id="2_fghij"]
+
+[node name="TrainingScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_abcde")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.4, 0.8, 0.9, 1)
+
+[node name="HeaderContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 60.0
+grow_horizontal = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 10
+
+[node name="Header" type="HBoxContainer" parent="HeaderContainer"]
+layout_mode = 2
+
+[node name="RaagNameLabel" type="Label" parent="HeaderContainer/Header"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 36
+text = "Raag Name"
+
+[node name="ModuleNameLabel" type="Label" parent="HeaderContainer/Header"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 24
+text = "Module Name"
+horizontal_alignment = 2
+
+[node name="NotesContainer" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="Bird" parent="." instance=ExtResource("2_fghij")]
+position = Vector2(100, 300)
+
+[node name="UI_Layer" type="CanvasLayer" parent="."]
+
+[node name="Footer" type="MarginContainer" parent="UI_Layer"]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -60.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 10
+
+[node name="CompleteButton" type="Button" parent="UI_Layer/Footer"]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+text = "Mark Lesson as Complete (Dev)"
+
+[node name="FeedbackContainer" type="VBoxContainer" parent="UI_Layer"]
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 95.0
+grow_horizontal = 2
+
+[node name="ProgressTrackerLabel" type="Label" parent="UI_Layer/FeedbackContainer"]
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="AlertLabel" type="Label" parent="UI_Layer/FeedbackContainer"]
+visible = false
+layout_mode = 2
+horizontal_alignment = 1

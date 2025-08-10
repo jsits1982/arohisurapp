@@ -1,0 +1,88 @@
+[gd_scene load_steps=3 format=3 uid="uid://bqw7p4xgyqj7a"]
+
+[ext_resource type="Script" uid="uid://da5pdey50oigi" path="res://MainMenu/MainMenu.gd" id="1_abcde"]
+[ext_resource type="Texture2D" uid="uid://ckb0skdwjs5je" path="res://MainMenu/dashboard.png" id="2_fghij"]
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_abcde")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_fghij")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 60
+theme_override_constants/margin_top = 40
+theme_override_constants/margin_right = 60
+theme_override_constants/margin_bottom = 40
+
+[node name="TopRightContainer" type="HBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+alignment = 2
+
+[node name="SettingsButton" type="Button" parent="MarginContainer/TopRightContainer"]
+layout_mode = 2
+text = "⚙️"
+flat = true
+
+[node name="CenterContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+alignment = 1
+
+[node name="WelcomeLabel" type="Label" parent="MarginContainer/CenterContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "🙏"
+horizontal_alignment = 1
+
+[node name="StartButton" type="Button" parent="MarginContainer/CenterContainer"]
+layout_mode = 2
+text = "Start Training"
+
+[node name="ContinueButton" type="Button" parent="MarginContainer/CenterContainer"]
+layout_mode = 2
+text = "Continue with Raag Yaman"
+
+[node name="BottomRightContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+alignment = 2
+
+[node name="PremiumButton" type="Button" parent="MarginContainer/BottomRightContainer"]
+layout_mode = 2
+text = "Unlock All Raags"
+
+[node name="ResetButton" type="Button" parent="MarginContainer/BottomRightContainer"]
+layout_mode = 2
+text = "Reset All Progress"
+
+[node name="PopupLabel" type="Label" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="PopupTimer" type="Timer" parent="."]

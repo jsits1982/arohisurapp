@@ -1,0 +1,28 @@
+[gd_scene load_steps=5 format=3 uid="uid://k00okxli82ux"]
+
+[ext_resource type="Script" uid="uid://wmu2p4f1ql2q" path="res://MainMenu/HitEffect.gd" id="1_6h5gu"]
+
+[sub_resource type="Gradient" id="Gradient_6qj1d"]
+colors = PackedColorArray(1, 1, 0, 1, 1, 1, 0, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_264gt"]
+gradient = SubResource("Gradient_6qj1d")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_83a2n"]
+particle_flag_disable_z = true
+initial_velocity_min = 80.0
+initial_velocity_max = 120.0
+gravity = Vector3(0, 0, 0)
+damping_min = 100.0
+damping_max = 100.0
+scale_min = 0.5
+color_ramp = SubResource("GradientTexture1D_264gt")
+
+[node name="HitEffect" type="GPUParticles2D"]
+emitting = false
+amount = 16
+lifetime = 1.84
+one_shot = true
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_83a2n")
+script = ExtResource("1_6h5gu")

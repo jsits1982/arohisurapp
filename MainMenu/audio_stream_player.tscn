@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://b5uccbu5g8wgf"]
+
+[ext_resource type="Script" uid="uid://hxctukmu0gn0" path="res://MainMenu/script.gd" id="1_db0d8"]
+
+[sub_resource type="AudioStreamMicrophone" id="AudioStreamMicrophone_td4n3"]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer"]
+stream = SubResource("AudioStreamMicrophone_td4n3")
+autoplay = true
+bus = &"MicInput"
+
+[node name="Node2D" type="Node2D" parent="."]
+script = ExtResource("1_db0d8")

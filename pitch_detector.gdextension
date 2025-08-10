@@ -1,0 +1,28 @@
+; pitch_detector.gdextension
+
+[configuration]
+
+entry_symbol = "pitch_detection_library_init"
+compatibility_minimum = "4.2"
+
+[libraries]
+
+# macOS
+macos.debug = "res://bin/libpitch_detector.macos.template_debug.x86_64.dylib"
+macos.debug = "res://bin/libpitch_detector.macos.template_debug.x86_64.dylib"
+macos.x86_64.release = "res://bin/libpitch_detector.macos.template_release.x86_64.dylib"
+macos.x86_64.release = "res://bin/libpitch_detector.macos.template_release.x86_64.dylib"
+
+# iOS (simulator and device)
+ios.debug.x86_64 = "res://bin/libpitch_detector.ios.template_debug.x86_64.dylib"
+ios.release.x86_64 = "res://bin/libpitch_detector.ios.template_release.x86_64.dylib"
+ios.debug.arm64 = "res://bin/libpitch_detector.ios.template_debug.arm64.dylib"
+ios.release.arm64 = "res://bin/libpitch_detector.ios.template_release.arm64.dylib"
+
+# Android
+android.debug.armv7 = "res://bin/libpitch_detector.android.template_debug.armv7.so"
+android.release.armv7 = "res://bin/libpitch_detector.android.template_release.armv7.so"
+android.debug.arm64 = "res://bin/libpitch_detector.android.template_debug.arm64.so"
+android.release.arm64 = "res://bin/libpitch_detector.android.template_release.arm64.so"
+android.debug.x86_64 = "res://bin/libpitch_detector.android.template_debug.x86_64.so"
+android.release.x86_64 = "res://bin/libpitch_detector.android.template_release.x86_64.so"
